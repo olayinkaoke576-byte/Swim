@@ -1,126 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>"Swimming Page Example">Swim — Learn and Enjoy</title>
-  <link href="styles.css" rel="stylesheet" title="Main Stylesheet" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A special one-month anniversary page for Mercy - Messages, music, and love">
+  <meta name="keywords" content="anniversary, love, mercy, one month, celebration">
+  <meta name="author" content="Your Name">
+  <meta name="theme-color" content="#ff6b81">
+  <title>Happy One Month, Mercy ❤️</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/mercy 1.jpg" type="image/jpeg">
 </head>
-<script></script>
-<body 
-bgcolor="#e0f7fa"
-border="2"
-align="center">
-<h1>Swim with Thrones</h1>
-    <p>Swimming helps with fitness</p>
-    <!-- Image -->
-    <img src= "images/swim 1.jpg" 
-    alt="Swimmer practicing freestyle stroke"
-    width="500" 
-    height="500">
-    <img src="images/8-15855H618_SPEEDO_S124_FASTSKIN_Intent_Regan_0658_R3_150dpi_RGB_1722511629.jpg"
-    alt="alt="alt="Swim suit advertising photo" 
-    width="500"
-     height="500">
-    <p>Swimming does a lot of amazing things for the human body, mind, and overall well-being</p>
-    <!-- video -->
-    <video src="videos/istockphoto-1286680037-640_adpp_is.mp4" alt="videos of a swimmer"  width="600" height="490"
-    controls
-    autoplay
-    loop
-    poster="images/Safe-to-Swim-in-a-Pool.jpg"></video>
-    <h2>Swimming Helps with Full-body workout </h2>
-    <p>Swimming works almost every major muscle group: arms, legs, core, and back all at once.</p>
-    <p>
-        Learn more about swimming on 
-        <a href="https://www.wikihow.com/Swim" target="_blank" title="Visit official swimming website">
-            wikihow
-        </a>
-    </p>
-    <h2>Swimming Boosts Mental Health</h2>
-    <p>Relaxing poolside sound</p>
-    <!-- Audio -->
-     <audio 
-    src="Audio/Zambolino-Surfing.mp3.mp3" 
-    controls
-    autoplay
-    loop>
-</audio>
-<!--iframe-->
-<h2>Watch: Technique Demo</h2>
-      <iframe
-          src="https://www.youtube.com/embed/HLwLuOIw4cA"
-          width="560"
-          height="315"
-          title="How To Swim For COMPLETE BEGINNERS in 2025"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen
-          style="display:block; margin: 10px auto;">
-      </iframe>
-<!---form-->
-<h2>Feedback Form</h2>
-<form>
-     <label for="name">Your Name:</label><br>
-    <input type="text" id="name" placeholder="Enter your name"><br><br>
+<body>
+  <div class="stage">
+    <div class="hearts"></div>
 
-    <label for="email">Email:</label><br>
-    <input type="email" id="email" placeholder="Enter your email"><br><br>
+    <header>
+      <div class="logo" role="img" aria-label="Mercy's portrait">
+        <img src="images/mercy 1.jpg" alt="Mercy">
+      </div>
+      <div>
+        <h1>Happy 1 Month, Mercy ❤️</h1>
+        <p class="lead">A little page to celebrate your very first month together — messages, music, and love.</p>
+      </div>
+    </header>
 
-    <label>
-      <input type="checkbox" checked> I love swimming
-    </label><br>
+    <div class="main">
+      <section class="card" id="leftCard">
+        <div class="message-area">
+          <div id="typeMessage" class="message" role="region" aria-live="polite"></div>
+          <div class="small">Tip: click "Next" to see more messages — or press ▶ to play music.</div>
+        </div>
 
-    <label>
-      <input type="radio" name="experience" checked> Beginner
-    </label>
-    <label>
-      <input type="radio" name="experience"> Advanced
-    </label><br><br>
+        <div class="controls">
+          <button class="btn play" id="playBtn" aria-label="Play background music">▶ Play</button>
+          <button class="btn" id="prevBtn" aria-label="Previous message">⟵ Prev</button>
+          <button class="btn" id="nextBtn" aria-label="Next message">Next ⟶</button>
+          <div style="flex:1"></div>
+          <label class="small" for="vol">Vol</label>
+          <input type="range" id="vol" min="0" max="1" step="0.01" value="0.6" style="width:120px" aria-label="Volume control">
+        </div>
 
-    <button type="submit" >
-      Submit
-    </button>
+        <footer>
+          <div>Made with ♥ for Mercy — one month down, forever to go.</div>
+        </footer>
+      </section>
 
-    <button type="button">
-      Disabled
-    </button>
-    </form>
+      <aside class="right">
+        <div class="portrait card">
+          <img src="images/me and her .jpg" alt="Me and Mercy"/>
+        </div>
 
-    <!-- Table Forms -->
-      <h2>Swim Practice Schedule</h2>
-  <table 
-  bgcolor="#ccccff"
-  border="2"
-  align="center">
-    <thead>
-      <tr>
-        <th colspan="3" title="Weekly schedule">Weekly Swim Schedule</th>
-      </tr>
-      <tr>
-        <th>Day</th>
-        <th>Activity</th>
-        <th>Time</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td rowspan="2">Monday</td>
-        <td>Warm-up</td>
-        <td>07:00 — 07:30</td>
-      </tr>
-      <tr>
-        <td>Main Swim</td>
-        <td>07:30 — 08:30</td>
-      </tr>
-      <tr>
-        <td>Friday</td>
-        <td>Technique</td>
-        <td>18:00 — 19:00</td>
-      </tr>
-    </tbody>
-  </table>
+        <div class="list card">
+          <div class="item">
+            <strong>How this works</strong><br/>
+            Messages rotate with a typewriter effect. Use the buttons to navigate. 
+            Add your own music file called <code>music.mp3</code> in the same folder or change the audio src.
+          </div>
+          <div class="item">
+            <strong>Pro tip</strong><br/>
+            Open this file in Chrome/Edge/Firefox. Autoplay may be blocked on some browsers, so use the Play button.
+            You can also use keyboard shortcuts: ← → arrows to navigate messages, spacebar to play/pause music.
+            Press 'L' to add extra love! ❤️
+          </div>
+        </div>
+      </aside>
+    </div>
 
-
-    </body>
+    <audio id="bgAudio" loop preload="auto">
+      <source src="Audio/blue (with MINNIE).mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
 </html>
