@@ -607,6 +607,148 @@ footer {
   }
 }
 
+@media (max-width: 400px) {
+  body {
+    padding: 5px;
+  }
+  
+  .stage {
+    padding: 10px;
+  }
+  
+  header h1 {
+    font-size: 18px;
+  }
+  
+  .logo {
+    height: 50px;
+    width: 50px;
+  }
+  
+  .lead {
+    font-size: 13px;
+  }
+  
+  .btn {
+    padding: 10px;
+    font-size: 15px;
+  }
+  
+  .message {
+    font-size: 15px;
+  }
+  
+  .card {
+    padding: 12px;
+    min-height: 280px;
+  }
+  
+  .message-area {
+    min-height: 160px;
+  }
+  
+  .list .item {
+    padding: 10px;
+    font-size: 13px;
+  }
+  
+  footer {
+    font-size: 12px;
+    margin-top: 15px;
+  }
+  
+  .small {
+    font-size: 12px;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .btn:hover {
+    transform: none;
+    background: var(--glass);
+    box-shadow: none;
+  }
+  
+  .btn:active:not(:disabled) {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card:hover {
+    transform: none;
+    box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
+  }
+  
+  .portrait img:hover {
+    transform: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Landscape mode optimizations */
+@media (max-height: 500px) and (orientation: landscape) {
+  body {
+    align-items: flex-start;
+    padding-top: 10px;
+  }
+  
+  .stage {
+    max-width: 95%;
+    padding: 15px;
+  }
+  
+  .card {
+    min-height: 250px;
+  }
+  
+  .message-area {
+    min-height: 150px;
+  }
+  
+  .portrait {
+    min-height: 200px;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --bg: #000000;
+    --card: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #e0e0e0;
+  }
+  
+  .logo {
+    border: 2px solid var(--accent);
+  }
+  
+  .card {
+    border: 1px solid var(--accent);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  .heart {
+    animation: none;
+  }
+  
+  .floating-love {
+    animation: none;
+  }
+}
+
 /* Loading states */
 .loading {
   opacity: 0.7;

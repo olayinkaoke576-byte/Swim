@@ -2,17 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="description" content="A special one-month anniversary page for Mercy - Messages, music, and love">
   <meta name="keywords" content="anniversary, love, mercy, one month, celebration">
   <meta name="author" content="Your Name">
   <meta name="theme-color" content="#ff6b81">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Happy 1 Month Mercy">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Happy One Month, Mercy ❤️</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="images/mercy 1.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="images/mercy 1.jpg">
 </head>
 <body>
   <div class="stage">
@@ -24,7 +28,7 @@
       </div>
       <div>
         <h1>Happy 1 Month, Mercy ❤️</h1>
-        <p class="lead">A little page to celebrate your very first month together — messages, music, and love.</p>
+        <p class="lead">A little page to celebrate our very first month together — messages, music, and love.</p>
       </div>
     </header>
 
@@ -32,16 +36,16 @@
       <section class="card" id="leftCard">
         <div class="message-area">
           <div id="typeMessage" class="message" role="region" aria-live="polite"></div>
-          <div class="small">Tip: click "Next" to see more messages — or press ▶ to play music.</div>
+          <div class="small">Tip: tap "Next" to see more messages — or press ▶ to play music.</div>
         </div>
 
         <div class="controls">
-          <button class="btn play" id="playBtn" aria-label="Play background music">▶ Play</button>
-          <button class="btn" id="prevBtn" aria-label="Previous message">⟵ Prev</button>
-          <button class="btn" id="nextBtn" aria-label="Next message">Next ⟶</button>
+          <button class="btn play" id="playBtn" aria-label="Play background music" touch-action="manipulation">▶ Play</button>
+          <button class="btn" id="prevBtn" aria-label="Previous message" touch-action="manipulation">⟵ Prev</button>
+          <button class="btn" id="nextBtn" aria-label="Next message" touch-action="manipulation">Next ⟶</button>
           <div style="flex:1"></div>
           <label class="small" for="vol">Vol</label>
-          <input type="range" id="vol" min="0" max="1" step="0.01" value="0.6" style="width:120px" aria-label="Volume control">
+          <input type="range" id="vol" min="0" max="1" step="0.01" value="0.6" style="width:120px" aria-label="Volume control" touch-action="none">
         </div>
 
         <footer>
@@ -63,8 +67,8 @@
           <div class="item">
             <strong>Pro tip</strong><br/>
             Open this file in Chrome/Edge/Firefox. Autoplay may be blocked on some browsers, so use the Play button.
-            You can also use keyboard shortcuts: ← → arrows to navigate messages, spacebar to play/pause music.
-            Press 'L' to add extra love! ❤️
+            You can also use swipe gestures or ← → arrows to navigate messages, tap to play/pause music.
+            Tap anywhere to add extra love! ❤️
           </div>
         </div>
       </aside>

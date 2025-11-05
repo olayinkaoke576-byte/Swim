@@ -235,3 +235,62 @@ setInterval(() => {
     spawnFloatingLove();
   }
 }, 10000);
+
+// Mobile touch support
+document.addEventListener('touchstart', handleTouchStart, false);
+document.addEventListener('touchmove', handleTouchMove, false);
+document.addEventListener('touchend', handleTouchEnd, false);
+
+let xDown = null;
+let yDown = null;
+
+function handleTouchStart(evt) {
+  xDown = evt.touches[0].clientX;
+  yDown = evt.touches[0].clientY;
+}
+
+function handleTouchMove(evt) {
+  if (!xDown || !yDown) {
+    return;
+  }
+
+  let xUp = evt.touches[0].clientX;
+  let yUp = evt.touches[0].clientY;
+
+  let xDiff = xDown - xUp;
+  let yDiff = yDown - yUp;
+
+  if (Math.abs(xDiff) > Math.abs(yDiff)) {
+    if (xDiff > 0) {
+      // Swipe left
+      nextBtn.click();
+    } else {
+      // Swipe right
+      prevBtn.click();
+    }
+  }
+
+  xDown = null;
+  yDown = null;
+}
+
+function handleTouchEnd(evt) {
+  // Add love on tap
+  spawnLoveHearts(3);
+  spawnFloatingLove();
+}
+
+// Prevent zoom on double tap
+let lastTouchEnd = 0;
+document.addEventListener('touchend', function (event) {
+  const now = (new Date()).getTime();
+  if (now - lastTouchEnd <= 300) {
+    event.preventDefault();
+  }
+  lastTouchEnd = now;
+}, false);
+
+// Optimize for mobile performance
+if ('ontouchstart' in window) {
+  document.body.classList.add('touch-device');
+}
